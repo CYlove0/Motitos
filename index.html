@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Leyes de la Computadora</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #000000, #550000);
+            color: white;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #ff0000;
+            text-shadow: 2px 2px 8px #ffcc00;
+            font-size: 3em;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        p.intro {
+            color: #ffcc00;
+            font-size: 1.2em;
+            text-align: center;
+            max-width: 600px;
+            margin: 10px auto 30px auto;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 2px solid #ff0000;
+            border-radius: 10px;
+            padding: 20px 30px;
+            width: 80%;
+            max-width: 800px;
+            color: #fff8dc;
+            box-shadow: 0px 0px 15px rgba(255, 0, 0, 0.5);
+        }
+
+        .card p {
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 1.05em;
+        }
+
+        /* 🔘 Botón de ubicación */
+        .btn-ubicacion {
+            display: inline-block;
+            margin: 30px auto;
+            padding: 15px 30px;
+            background: linear-gradient(90deg, #ff0000, #ffcc00);
+            color: #000;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 0 15px rgba(255, 255, 0, 0.5);
+            transition: transform 0.2s, box-shadow 0.3s;
+        }
+
+        .btn-ubicacion:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px rgba(255, 255, 0, 0.8);
+        }
+
+        /* 🎵 Buscador de canciones */
+        .buscador {
+            margin: 20px auto 40px auto;
+            text-align: center;
+        }
+
+        .buscador input {
+            padding: 12px 20px;
+            border-radius: 30px;
+            border: 2px solid #ffcc00;
+            width: 300px;
+            font-size: 1em;
+            outline: none;
+        }
+
+        .buscador button {
+            margin-left: 10px;
+            padding: 12px 25px;
+            background: linear-gradient(90deg, #ff0000, #ffcc00);
+            border: none;
+            border-radius: 30px;
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.3s;
+        }
+
+        .buscador button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px rgba(255, 255, 0, 0.8);
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 15px;
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hola Mundo</h1>
+    <p class="intro">¡Este es mi primer sitio web!</p>
+
+    <div class="card">
+        <p>
+            Las leyes de la computadora son un conjunto de normas y principios que regulan el uso, desarrollo y protección de la tecnología informática. Estas leyes buscan garantizar que las herramientas digitales se utilicen de forma ética, segura y responsable. Incluyen aspectos como la protección de datos personales, los derechos de autor del software y la prevención de delitos informáticos. También establecen sanciones para quienes acceden sin permiso a sistemas, roban información o difunden virus. En muchos países, estas leyes se actualizan constantemente debido al rápido avance tecnológico. La ciberseguridad y la privacidad digital son hoy pilares fundamentales de la legislación informática. Además, promueven la educación sobre el uso responsable de la tecnología en empresas y escuelas. Gracias a ellas, los usuarios tienen derechos y obligaciones al interactuar con sistemas computacionales. En resumen, las leyes de la computadora buscan equilibrar la innovación tecnológica con la protección de las personas y sus datos.
+        </p>
+    </div>
+
+    <!-- 🔘 Botón de ubicación -->
+    <a class="btn-ubicacion" href="https://www.google.com/maps/place/KFC/@19.3079618,-99.6319687,17z/data=!4m6!3m5!1s0x85cd8a019831dfab:0xd8b346e24adc873a!8m2!3d19.3088152!4d-99.6320238!16s%2Fg%2F1hdz3hycb?entry=ttu&g_ep=EgoyMDI1MTEwMi4wIKXMDSoASAFQAw%3D%3D" 
+       target="_blank">
+       📍 Ver ubicación de mi negocio
+    </a>
+
+    <!-- 🎵 Buscador de canciones -->
+    <div class="buscador">
+        <input type="text" id="songInput" placeholder="Escribe el nombre de una canción...">
+        <button onclick="buscarCancion()">🎶 Buscar</button>
+    </div>
+
+    <footer>
+        © 2025 - Sitio creado por [Tu Nombre]
+    </footer>
+
+    <script>
+        function buscarCancion() {
+            const song = document.getElementById("songInput").value.trim();
+            if (song) {
+                const query = encodeURIComponent(song);
+                window.open(https://www.youtube.com/results?search_query=${query}, '_blank');
+            } else {
+                alert("Por favor, escribe el nombre de una canción.");
+            }
+        }
+    </script>
+</body>
+</html>
